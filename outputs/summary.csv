@@ -1,0 +1,10 @@
+,value
+forward,1.154015
+plain_deposit_rate_pct,-0.196903
+example_strike,1.170000
+example_rate_smile_pct,4.693504
+example_rate_atm_vol_pct,4.827970
+example_conversion_probability_pct,41.382225
+example_bank_hedge_sell_eur,4547879.589871
+strike_for_3pct_rate,1.192992
+margin_if_quoted_2pct_at_example_strike_pct,2.793504
